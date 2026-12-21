@@ -124,4 +124,3 @@ The BOM contains the component names, quantities, part numbers, supplier listing
 
 * BITSHIFT is a personal hardware project. The current repository contains the design files and manufacturing exports; the physical PCB has not yet been manufactured and tested.
 
-I kept the BOM as a link rather than inventing supplier prices or quantities that I can't verify.
