@@ -90,19 +90,18 @@ These files are intended for PCB manufacturing. The design still needs to be che
 
 ## Bill of Materials (BOM)
 
-| ID | Component | Designator | Footprint | Qty | Manufacturer | Manufacturer Part Number | Supplier |
-|---:|---|---|---|---:|---|---|---|
-| 1 | NFC Antenna (25 × 48 mm) | 1 | 25X48MM_NFC_ANTENNA | 1 | — | — | — |
-| 2 | 220nF Capacitor | C1 | C0402 | 1 | TDK | C1005X5R0J224KT000F | LCSC |
-| 3 | Red LED | LED1 | LED1206-RD_1 | 1 | Würth | 150120SS75000 | LCSC |
-| 4 | 47Ω Resistor | R1 | R0603 | 1 | UNI-ROYAL | 0603WAF470JT5E | LCSC |
-| 5 | NFC Chip | U1 | XQFN-8 | 1 | NXP | NT3H2111W0FHKH | LCSC |
+ID,Component,Part Number,Qty,Unit Price,Supplier Listing,Line Price,Pricing Notes
+1,NFC Controller IC (NXP NTAG I²C plus),NT3H2111W0FHKH,1,₹74.79,https://varnitronics.com/components/p/nt3h2111w0fhkh-C710403,₹74.79,"₹74.79 each, excluding GST; ₹88.25 including 18% GST. Price shown for 1+ quantity."
+2,"Ceramic Capacitor (220nF, 0402, X5R, 6.3V)",C1005X5R0J224KT000F,1,$0.0113 (reference),https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_TDK-C1005X5R0J224KT000F_C76593.html,$0.0113 (reference),LCSC reference tier is 50+ at $0.0113 each; currently out of stock. Not included in INR subtotal.
+3,Red SMD LED (1206),150120SS75000,1,₹22.42,https://in.element14.com/wurth-elektronik/150120ss75000/led-1206-sup-red-60mcd-630nm/dp/2322087,₹22.42,"Listed price for 5+ quantity; minimum order is 5 pieces, so checkout line for 5 is ₹112.10."
+4,"Thick Film Resistor (47Ω, 1%, 0603)",0603WAF470JT5E,1,₹1.60,https://evelta.com/royal-ohm/,₹1.60,"Exact part listed by Evelta at ₹1.60 each, excluding GST."
+5,Custom NFC Antenna (25 × 48mm PCB trace),Custom PCB antenna,1,Included in PCB fabrication,https://jlcpcb.com/,Not separately priced,"Antenna is designed as a copper trace on the PCB; its cost is part of PCB fabrication, not a separately purchased component."
 
-**Total component entries:** 5
+**Total component entries:** ~100rs
 
 The BOM contains the component names, footprints, quantities, manufacturer part numbers, and supplier information exported from EasyEDA.
 
-[View Original BOM CSV](./BOM_BITSHIFT_2026-11-03%20(1).csv)
+[View Original BOM CSV](./BITSHIFT_BOM.csv)
 
 
 ## Tools Used
